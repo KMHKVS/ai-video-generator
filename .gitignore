@@ -17,3 +17,7 @@ SadTalker/
 # OS
 .DS_Store
 Thumbs.db
+*.onnx
+*.pth
+*.ckpt
+checkpoints/
